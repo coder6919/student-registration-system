@@ -1,6 +1,6 @@
 Student Registration System
 A fully responsive, single-page web application for managing student records. This system allows for the creation, reading, updating, and deletion (CRUD) of student entries, with all data saved directly in the browser's local storage.
-
+Github-Link[https://github.com/coder6919/student-registration-system]
  Features
 This project implements all the core requirements of a modern data management system:
 
